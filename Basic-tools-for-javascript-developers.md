@@ -36,6 +36,43 @@ npx create-react-app my-first-app
 
 # git
 
+Important terms
+
+* repository
+** some local folder that has a .git hidden folder
+** ```git init``` creates this folder
+** includes all sub-folders
+* change
+** new line
+** deleted line
+** new file
+** deleted file
+* view the status
+** check what changes in your current local repo
+** ...are staged
+** ...are not staged
+** ```git status```
+* stage changes
+** ```git add``` stages one or many changes
+** it is not in the change history but prepared to become a change in the history
+** you cannot add a change that is not staged
+** e.g. ```git add -A``` stages all changes in the current repo
+** e.g. ```git add -p``` asks if you want to stage for each change you did
+* commit changes
+** add the staged changes into the repository
+** commit message & author
+** identified with a hash code
+** ```git commit -m 'describe your changes'
+** adds all staged changes to become a new history entry in you local git repo
+* branch
+* create and work within a branch
+* remote vs. local
+* pull changes
+* push changes
+* merge changes
+* rebase a branch
+
+
 https://education.github.com/git-cheat-sheet-education.pdf
 
 .gitignore file ignores files to add
