@@ -10,7 +10,10 @@ https://docs.npmjs.com/
 
 ## node 
 
-node = nodejs is a javascript environment without internet browser like Chrome, Edge, Firefox, Safari ## ## npm
+node = nodejs is a javascript environment without internet browser like Chrome, Edge, Firefox, Safari
+
+## npm
+
 npm = node package manager to maintain your npm based project/library/app - start with
 npm init generates a basic package.json which defines the new package (=app, lib, frontend)
     
