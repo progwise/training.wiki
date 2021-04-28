@@ -13,11 +13,7 @@ npm init generates a basic package.json which defines the new package (=app, lib
 mkdir exercise
 npm init
 ```
-You could start with this for any javascript/typescript application but there are starters, e.g. create-react-app which will prepare more.
 
-* npm install <package-name>@latest
-  * installs the <package-name> package with the latest version
-  * changes the dependencies section of your package.json
 ```
 {
   "name": "timebook-app-frontend",
@@ -29,6 +25,23 @@ You could start with this for any javascript/typescript application but there ar
   },
   "author": "progwise trainer",
   "license": "MIT"
+}
+```
+
+
+You could start with this for any javascript/typescript application but there are starters, e.g. create-react-app which will prepare more.
+
+* npm install <package-name>@latest
+  * installs the <package-name> package with the latest version
+  * changes the dependencies section of your package.json
+  * e.g. ```npm install react@latest``` will change the package.json file and install the react package with it's dependencies into node_modules folder
+```
+{
+  "name": "timebook-app-frontend",
+  ...
+  "dependencies": {
+    "react": "^17.0.2"
+  }
 }
 ```
 
