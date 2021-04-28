@@ -4,7 +4,7 @@ https://reactjs.org/docs/hello-world.html
 
 Just try out to run it without any generated code or prepared helpers. 
 
-create my-example.html
+create my-react-example.html
 ```
 <html>
     <body>
@@ -22,6 +22,8 @@ create my-example.html
 </html>
 
 ```
+
+> ...but no one will work like this in React
 
 # create-react-app
 
