@@ -18,7 +18,7 @@ You could start with this for any javascript/typescript application but there ar
 * npm install <package-name>@latest
   * installs the <package-name> package with the latest version
   * changes the dependencies section of your package.json
-  ```
+```
 {
   "name": "timebook-app-frontend",
   "version": "1.0.0",
@@ -30,7 +30,7 @@ You could start with this for any javascript/typescript application but there ar
   "author": "progwise trainer",
   "license": "MIT"
 }
-  ```
+```
 
 # npx
 
