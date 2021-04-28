@@ -1,0 +1,27 @@
+https://docs.npmjs.com/
+
+# node 
+
+node = nodejs is a javascript environment without internet browser like Chrome, Edge, Firefox, Safari
+
+# npm
+
+npm = node package manager to maintain your npm based project/library/app - start with
+npm init generates a basic package.json which defines the new package (=app, lib, frontend)
+    
+```
+mkdir exercise
+npm init
+```
+You could start with this for any javascript/typescript application but there are starters, e.g. create-react-app which will prepare more.
+
+# npx
+
+npx = npm which can execute scripts directly from the internet - the package you run needs no install before you execute
+
+```
+mkdir my-new-app
+cd my-new-app
+npx create-react-app my-first-app
+```
+...you just created a new package.json which defines a new npm package which will become your new application
