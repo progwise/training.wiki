@@ -4,8 +4,6 @@ https://reactjs.org/docs/hello-world.html
 
 Just try out to run it without any generated code or prepared helpers. 
 
-## Without npm
-
 create my-example.html
 ```
 <html>
