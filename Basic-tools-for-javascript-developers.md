@@ -1,6 +1,8 @@
 # Markdown
 
-md = markdown https://www.markdownguide.org/basic-syntax/
+md = markdown 
+
+https://www.markdownguide.org/basic-syntax/
 
 # Node & npm
 
