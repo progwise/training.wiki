@@ -39,10 +39,13 @@ npx create-react-app my-first-app
 Important terms
 
 * repository
+
 ** some local folder that has a .git hidden folder
 ** ```git init``` creates this folder
 ** includes all sub-folders
+
 * change
+
 ** new line
 ** deleted line
 ** new file
