@@ -4,7 +4,7 @@ This is a good starting point for new developers to learn.
 
 # Prerequisites
 
-* **HTML** is the foundation somehow. Learn it using https://www.freecodecamp.org/learn/responsive-web-design/ 
+* **HTML/CSS** is the foundation somehow. Learn it using https://www.freecodecamp.org/learn/responsive-web-design/ 
 * **Javascript** is the foundation too. Learn it using https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/
 * **Typescript** is the language we will use most of the time
   https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
