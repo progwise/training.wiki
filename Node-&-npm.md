@@ -34,7 +34,7 @@ You could start with this for any javascript/typescript application but there ar
 * npm install <package-name>@latest
   * installs the <package-name> package with the latest version
   * changes the dependencies section of your package.json
-  * e.g. ```npm install react@latest``` will change the package.json file and install the react package with it's dependencies into node_modules folder
+  * e.g. ```npm install react@latest``` will change the package.json file and install the react package with its dependencies into node_modules folder
 ```
 {
   "name": "timebook-app-frontend",
@@ -44,6 +44,12 @@ You could start with this for any javascript/typescript application but there ar
   }
 }
 ```
+* npm install
+  * shorter: npm i
+  * reads the package.json dependencies
+  * downloads and stores the missing dependencies into node_modules folder
+  * node_modules folder should be never published into git (.gitignore it!)
+
 
 # npx
 
