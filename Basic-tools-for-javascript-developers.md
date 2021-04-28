@@ -36,6 +36,8 @@ npx create-react-app my-first-app
 
 # git
 
+https://education.github.com/git-cheat-sheet-education.pdf
+
 .gitignore file ignores files to add
 
 ```
