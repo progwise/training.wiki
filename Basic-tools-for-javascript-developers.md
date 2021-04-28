@@ -23,7 +23,9 @@ npm init
 ```
 You could start with this for any javascript/typescript application but there are starters, e.g. create-react-app which will prepare more.
 
-## npx = npm which can execute scripts directly from the internet - the package you run needs no install before you execute
+## npx
+
+npx = npm which can execute scripts directly from the internet - the package you run needs no install before you execute
 
 ```
 mkdir my-new-app
