@@ -15,6 +15,23 @@ npm init
 ```
 You could start with this for any javascript/typescript application but there are starters, e.g. create-react-app which will prepare more.
 
+* npm install <package-name>@latest
+  * installs the <package-name> package with the latest version
+  * changes the dependencies section of your package.json
+  ```
+{
+  "name": "timebook-app-frontend",
+  "version": "1.0.0",
+  "description": "This will become a React app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "progwise trainer",
+  "license": "MIT"
+}
+  ```
+
 # npx
 
 npx = npm which can execute scripts directly from the internet - the package you run needs no install before you execute
