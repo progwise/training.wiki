@@ -49,7 +49,30 @@ You could start with this for any javascript/typescript application but there ar
   * reads the package.json dependencies
   * downloads and stores the missing dependencies into node_modules folder
   * node_modules folder should be never published into git (.gitignore it!)
-
+* npm install <package-name> --save-dev
+  * save it into dev-dependencies section
+  * shorter -D instead of --save-dev
+  * used for packages that do not be included into production
+  * e.g. npm install @types/react --save-dev
+```
+{
+  "name": "timebook-app-frontend",
+  "version": "1.0.0",
+  "description": "This will become a React app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "progwise trainer",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.4"
+  }
+}
+```
 
 # npx
 
