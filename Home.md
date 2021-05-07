@@ -33,7 +33,7 @@ There are different kinds of casing styles: Camel, Pascal, Snake, and Kebab Case
 * A method is a function inside a component.
 * Parameter names are written in camelCase.
 * Constant names and variable names are written in camelCase.
-* Constant names for primitive types that will not change over time should be written in ALL_CAPS
+* Constant names for primitive types that will not change over time should be written in ALL_CAPS_SNAKE
 
 ```
 const major = { firstName: 'John', lastName: 'Deer' }
