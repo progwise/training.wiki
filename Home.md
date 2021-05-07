@@ -28,12 +28,12 @@ There are different kinds of casing styles: Camel, Pascal, Snake, and Kebab Case
   * https://chaseadams.io/posts/most-common-programming-case-types/
 
 * **React conventions**
-* Class Names and exported component function names are written in PascalCase.
-* Method are written in camelCase.
-* A method is a function inside a component.
-* Parameter names are written in camelCase.
-* Constant names and variable names are written in camelCase.
-* Constant names for primitive types that will not change over time should be written in ALL_CAPS_SNAKE
+  * Class Names and exported component function names are written in PascalCase.
+  * Method are written in camelCase.
+  * A method is a function inside a component.
+  * Parameter names are written in camelCase.
+  * Constant names and variable names are written in camelCase.
+  * Constant names for primitive types that will not change over time should be written in ALL_CAPS_SNAKE
 
 ```
 const major = { firstName: 'John', lastName: 'Deer' }
