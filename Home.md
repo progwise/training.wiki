@@ -22,3 +22,22 @@ This is a good starting point for new developers to learn.
   Transforming Javascript or Typescript code into Browser-readable Javascript code.
 * **Compiler / to compile**
   Transforming source code in some programming language into Machine Code that could be executed by the computer processor or some intermediate abstracted processor like it is the case in Java, C#
+
+# Case Styles
+There are different kinds of casing styles: Camel, Pascal, Snake, and Kebab Case. Elaborated info on:
+  * https://chaseadams.io/posts/most-common-programming-case-types/
+
+* **React conventions**
+* Class Names and exported component function names are written in PascalCase.
+* Method are written in camelCase.
+* A method is a function inside a component.
+* Parameter names are written in camelCase.
+* Constant names and variable names are written in camelCase.
+* Constant names for primitive types that will not change over time should be written in ALL_CAPS
+
+```
+const major = { firstName: 'John', lastName: 'Deer' }
+const MAX_VAL = 47
+const ATTR_NAME_KEY = 'Identifier'
+const [ counter, setCounter ] = useState(0)
+```
