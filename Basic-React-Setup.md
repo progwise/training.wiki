@@ -6,35 +6,35 @@
 
 The first syntax that you start to write on index.js:
 
-`import React from "react" //Makes the html elements to properly work, as JSX.`
+```import React from "react" //Makes the html elements to properly work, as JSX.```
 
-`import ReactDOM from "react-dom"`
+```import ReactDOM from "react-dom"```
 
-`ReactDOM.render(<h1>Hello world!</h1>, document.getElementById("root")) //(An ID="root" found in index html)`
-`//Literally speaking: ReactDOM.render(TO BE RENDERED, WHERE TO)`
+```ReactDOM.render(<h1>Hello world!</h1>, document.getElementById("root")) //(An ID="root" found in index html)```
+```//Literally speaking: ReactDOM.render(TO BE RENDERED, WHERE TO)```
 
-_No two elements can be written separately, must always be wrapped together, for example with a <div> element._
+``_No two elements can be written separately, must always be wrapped together, for example with a <div> element._``
 
-# Functional Components
-`import React from "react"`
+``# Functional Components``
+```import React from "react"```
 
-`import ReactDOM from "react-dom"`
+```import ReactDOM from "react-dom"```
 
-`function MyComponent() {`
+```function MyComponent() {```
 
-  `return (`
+  ```return (```
 
-    `<ol>`
+    ```<ol>```
 
-      `<li>Info1</li>`
+      ```<li>Info1</li>```
 
-      `<li>Info2</li>`
+      ```<li>Info2</li>```
 
-    `</ol>`
+    ```</ol>```
 
-  `)`
+  ```)```
 
-`}`
+```}```
 
 `ReactDOM.render(`
   `<MyComponent />, //The function component (MyComponent) goes here instaed of writing the whole code.`
