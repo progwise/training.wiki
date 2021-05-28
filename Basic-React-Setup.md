@@ -29,12 +29,9 @@ function MyComponent() {
     </ol>
   )
 }
-```
 
-```
 ReactDOM.render(
-  <MyComponent />, //The function component (MyComponent) goes here instaed of writing the whole code.
-  document.getElementById("root")
+  <MyComponent />, document.getElementById("root") //The function component (MyComponent) goes here instaed of writing the whole code.
 )
 ```
 
