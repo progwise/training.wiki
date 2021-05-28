@@ -16,6 +16,7 @@ The first syntax that you start to write on index.js:
 
 # Functional Components
 `import React from "react"`
+
 `import ReactDOM from "react-dom"`
 
 `function MyComponent() {`
@@ -35,6 +36,7 @@ The first syntax that you start to write on index.js:
 Moreover, for a better organization the function component goes in two a separate folder that will include several other components. The components will need to be exported from the component folder like so, `export default MyComponent`. It would always be better to name component files like the components themselves, for example in a CamelCase. And the above code would look like so, after moving the component to the folder.
 
 `import React from "react"`
+
 `import ReactDOM from "react-dom"`
 
 `import MyComponent from "./components/MyInfo"` //Needs importing from the components folder created.
