@@ -7,6 +7,7 @@
 The first syntax that you start to write on index.js:
 
 `import React from "react" //Makes the html elements to properly work, as JSX.`
+
 `import ReactDOM from "react-dom"`
 
 `ReactDOM.render(<h1>Hello world!</h1>, document.getElementById("root")) //(An ID="root" found in index html)`
@@ -20,12 +21,19 @@ The first syntax that you start to write on index.js:
 `import ReactDOM from "react-dom"`
 
 `function MyComponent() {`
+
   `return (`
+
     `<ol>`
+
       `<li>Info1</li>`
+
       `<li>Info2</li>`
+
     `</ol>`
+
   `)`
+
 `}`
 
 `ReactDOM.render(`
