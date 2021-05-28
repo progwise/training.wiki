@@ -1,4 +1,4 @@
-# A React App includes:
+###  A React App includes:
 * * index.html - Every code that is written goes here and is seen, for example in web browser.
 * * index.js - This is where most of the codes are written, including the functional components. Functional components can include several lines of JSX that look similar to HTML.
 * * styles.css - This is where your styling is stored.
@@ -13,7 +13,7 @@ The first syntax that you start to write on index.js:
 `ReactDOM.render(<h1>Hello world!</h1>, document.getElementById("root")) //(An ID="root" found in index html)`
 `//Literally speaking: ReactDOM.render(TO BE RENDERED, WHERE TO)`
 
-****No two elements can be written separately, must always be wrapped together, for example with a <div> element.
+_No two elements can be written separately, must always be wrapped together, for example with a <div> element._
 
 # Functional Components
 `import React from "react"`
