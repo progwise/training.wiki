@@ -7,6 +7,7 @@ This is a good starting point for new developers to learn.
 * turborepo
 * pnpm
 * nextjs
+* Tailwind CSS
 
 # Prerequisites
 
