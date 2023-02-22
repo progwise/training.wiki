@@ -2,6 +2,12 @@ Welcome to the training wiki!
 
 This is a good starting point for new developers to learn.
 
+# Whats missing
+
+* turborepo
+* pnpm
+* nextjs
+
 # Prerequisites
 
 * **HTML/CSS** is the foundation somehow. Learn it using https://www.freecodecamp.org/learn/responsive-web-design/ 
